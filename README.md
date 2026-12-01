@@ -365,7 +365,7 @@ adb -s "$TARGET" shell getprop ro.boot.slot_suffix          # _a
 ## Experimental One-Click Linux Wizard (`UNTESTED`)
 
 > [!WARNING]
-> **UNTESTED WRAPPER:** An experimental, self-contained Linux desktop GUI (`tkinter`) and terminal CLI (`--cli`) wizard automating Phases 1–8 lives in [`oneclick-untested/`](oneclick-untested/README.md). While it invokes this repository's verified binaries (`bin/armeabi-v7a/read_state`, `bin/armeabi-v7a/unlock_once`) and OTA/boot scripts (`tools/*.py`), **the automated wrapper itself has NOT yet been tested end-to-end on live hardware.** Follow the manual guide above for the hardware-proven procedure, or read [`oneclick-untested/README.md`](oneclick-untested/README.md) before testing.
+> **UNTESTED WRAPPER:** For the standalone **multi-device** Linux GUI & CLI wizard supporting **both `YOC` and the 2026 4K Pro (`jarvis2` US & Canada/ROW)** (plus a read-only `/dev/tee0` compatibility scanner for other `onn.` models), see **[`firejackson1/onn-14-oneclick-unlock-root`](https://github.com/firejackson1/onn-14-oneclick-unlock-root)**. A YOC-only copy also lives in [`oneclick-untested/`](oneclick-untested/README.md). Neither automated wrapper has been tested end-to-end on live hardware yet—follow the manual guide above for the hardware-proven procedure.
 
 ```bash
 cd oneclick-untested
