@@ -375,3 +375,11 @@ user re-enables ADB debugging and `verify` proves orange/unlocked.
   hardware fallback if a future flash is unbootable.
 - This is the first YOC on this method; `unlock_hardware_verified` in
   `profile.json` flips to true only after the first verified unlock.
+
+
+---
+
+## Experimental One-Click Linux Wizard (`UNTESTED`)
+
+> [!WARNING]
+> **UNTESTED WRAPPER:** An experimental, self-contained Linux GUI/CLI wizard wrapping Phases 1–8 lives in [`oneclick-untested/`](oneclick-untested/README.md). While it calls this repository's verified binaries (`bin/armeabi-v7a/read_state`, `bin/armeabi-v7a/unlock_once`) and OTA/boot tools (`tools/*.py`), **the automated wrapper itself has NOT yet been tested end-to-end on live hardware.** Use the manual step-by-step instructions above for the proven flow, or inspect [`oneclick-untested/README.md`](oneclick-untested/README.md) before running.

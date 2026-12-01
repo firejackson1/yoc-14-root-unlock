@@ -1,0 +1,22 @@
+{
+  "boot": {
+    "size": 67108864,
+    "sha256": "9573ad1de84af6bef755b6ff355983831e5864e3c40fdc4901d5ccfabcc4d092"
+  },
+  "vendor_boot": {
+    "size": 25165824,
+    "sha256": "a06b0ac8a51a8027edbea0b358e1a453c71a38a66ddc3cdf3472534f319efc1e"
+  },
+  "vbmeta": {
+    "size": 8192,
+    "sha256": "fa436d39375dbd3ac2d727620a17b5b8e5055be3d50d2b1421c48403c59b2251"
+  },
+  "vbmeta_system": {
+    "size": 4096,
+    "sha256": "c33aab4f20d10bf6dcfcad7eaf56a299219b0968c299d348724f4bd124c7a91b"
+  },
+  "dtbo": {
+    "size": 2097152,
+    "sha256": "5630b4a78af70e3b4ddcf9d4844ba3270a348d4dc231388472751dea6af08f8d"
+  }
+}

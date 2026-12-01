@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=onn. 4K (YOC) Unlock & Root [UNTESTED]
+Comment=[UNTESTED] One-click AVB unlock and Magisk v30.7 root wizard for onn. 4K Streaming Box (YOC)
+Exec=bash -c 'cd "$(dirname "%k")" && ./run.sh'
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;System;
